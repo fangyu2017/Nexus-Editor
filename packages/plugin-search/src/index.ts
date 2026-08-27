@@ -1162,3 +1162,6 @@ export function createSearchPlugin(options: SearchPluginOptions = {}): NexusPlug
     cmExtensions
   };
 }
+
+export { fuzzyMatch, fuzzyFilter } from "./fuzzy";
+export type { FuzzyMatchResult, FuzzyOptions } from "./fuzzy";
